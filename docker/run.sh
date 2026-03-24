@@ -1,0 +1,1 @@
+ docker run -d --name docker_simcc -p 5437:5432 docker_simcc
